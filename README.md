@@ -39,3 +39,46 @@ Sequence analysis tools like this form the first step in mutation screening pipe
 ```bash
 git clone https://github.com/nitya-sharma8/dna-analyser.git
 cd dna-analyser
+python dna_analyser.py
+```
+---
+## 💻 Sample Output
+```
+Enter DNA sequence: ATGCGTAACGT
+
+Base Counts: {'A': 3, 'T': 3, 'G': 3, 'C': 2}
+GC Content: 45.45%
+Complementary strand: TACGCATTGCA
+```
+
+---
+
+## 🗺️ Roadmap
+
+- [x] Nucleotide frequency counter
+- [x] GC content calculator
+- [x] Complementary strand generator
+- [ ] FASTA file input support
+- [ ] Codon to amino acid translation
+
+---
+
+## 🧑‍💻 Built By
+
+**Nitya Sharma** — BSc Biotechnology, Manipal University Jaipur
+
+[GitHub](https://github.com/nitya-sharma8)
+
+---
+
+## 📄 License
+
+MIT License — see [LICENSE](LICENSE) for details.
+
+
+
+
+
+
+
+
